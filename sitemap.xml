@@ -6,7 +6,7 @@
   <!-- 1. Main Home Portal -->
   <url>
     <loc>https://ayascell.com/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/" />
@@ -21,7 +21,7 @@
   <!-- 2. Ecosystem Main Hub -->
   <url>
     <loc>https://ayascell.com/ecosystem/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/ecosystem/" />
@@ -36,7 +36,7 @@
   <!-- 3. Ayas OS Official Portal -->
   <url>
     <loc>https://ayascell.com/AyasOS/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/AyasOS/" />
@@ -51,7 +51,7 @@
   <!-- 4. Community & Discussions Portal -->
   <url>
     <loc>https://ayascell.com/ayas-discussions/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/ayas-discussions/" />
@@ -66,7 +66,7 @@
   <!-- 5. Workspace & Hardware Setup -->
   <url>
     <loc>https://ayascell.com/setup.html</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/setup.html" />
@@ -81,7 +81,7 @@
   <!-- 6. Contributors & Partners -->
   <url>
     <loc>https://ayascell.com/contributors.html</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/contributors.html" />
@@ -96,7 +96,7 @@
   <!-- 7. Official Links Hub -->
   <url>
     <loc>https://ayascell.com/links.html</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/links.html" />

@@ -5335,6 +5335,7 @@ body.show-en div.lang-en, body.show-en p.lang-en, body.show-en h1.lang-en, body.
     position: relative;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 1fr; /* Satırlar eşit yükseklikte -> yatay çizgi tam ortada */
     background: rgba(11, 13, 20, 0.85);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);

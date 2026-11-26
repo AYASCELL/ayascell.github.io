@@ -4957,11 +4957,31 @@ body.show-en div.lang-en, body.show-en p.lang-en, body.show-en h1.lang-en, body.
 }
 
 .contrib-showcase-grid {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
     gap: 25px;
     margin-top: 28px;
+}
+
+.contrib-showcase-grid > .ambient-project-card {
+    min-height: 360px;
+}
+
+#direct-providers .contrib-showcase-grid > .ambient-project-card {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 25px) / 2);
+}
+
+@media (max-width: 768px) {
+    .contrib-showcase-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #direct-providers .contrib-showcase-grid > .ambient-project-card {
+        width: 100%;
+    }
 }
 
 .contrib-card {

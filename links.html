@@ -10,14 +10,14 @@
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
     <!-- Önbellek Engelleme / Anlık Güncelleme Sonu -->
-    <title>Links | AYASCELL</title>
-    
+    <title>Tüm Bağlantılar | AYASCELL</title>
+
     <link rel="canonical" href="https://ayascell.com/links.html">
     <link rel="alternate" hreflang="tr" href="https://ayascell.com/links.html">
-    <link rel="alternate" hreflang="en" href="https://ayascell.com/links.html">
     <link rel="alternate" hreflang="x-default" href="https://ayascell.com/links.html">
-    <meta name="description" content="Official AYASCELL links: Ecosystem, Ayas OS, Google Play releases, GitHub, LinkedIn, YouTube, Discord, and social media profiles.">
-    <meta name="keywords" content="AYASCELL Links, AYASCELL, Ayas OS, Ecosystem, Google Play, GitHub, LinkedIn, Discord">
+    <meta name="description"
+        content="AYASCELL sosyal medya hesapları, LinkedIn, GitHub, Google Play uygulamaları, Ekosistem projeleri ve topluluk bağlantıları.">
+    <meta name="keywords" content="AYASCELL Links, AYASCELL Bağlantılar, LinkedIn, GitHub, Ecosystem, Google Play, Ayas OS">
     <meta name="author" content="AYASCELL">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -28,18 +28,18 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="AYASCELL">
     <meta property="og:url" content="https://ayascell.com/links.html">
-    <meta property="og:title" content="Links | AYASCELL">
-    <meta property="og:description" content="Official AYASCELL projects, Ayas OS, Google Play releases, and social media profiles.">
+    <meta property="og:title" content="Tüm Bağlantılar | AYASCELL">
+    <meta property="og:description" content="AYASCELL sosyal medya hesapları, mağaza profilleri ve proje bağlantıları.">
     <meta property="og:image" content="https://ayascell.com/assets/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:locale" content="en_US">
-    <meta property="og:locale:alternate" content="tr_TR">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:locale:alternate" content="en_US">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Links | AYASCELL">
-    <meta name="twitter:description" content="Official AYASCELL projects, Ayas OS, Google Play releases, and social media profiles.">
+    <meta name="twitter:title" content="Tüm Bağlantılar | AYASCELL">
+    <meta name="twitter:description" content="AYASCELL sosyal medya hesapları, mağaza profilleri ve proje bağlantıları.">
     <meta name="twitter:image" content="https://ayascell.com/assets/og-image.png">
 
     <!-- Favicon -->
@@ -55,7 +55,7 @@
         {
           "@type": "ProfilePage",
           "@id": "https://ayascell.com/links.html#profilepage",
-          "name": "AYASCELL Official Links",
+          "name": "Tüm Bağlantılar | AYASCELL",
           "url": "https://ayascell.com/links.html",
           "image": "https://ayascell.com/assets/ayascell-logo-dark.png",
           "isPartOf": {
@@ -67,11 +67,11 @@
             "name": "AYASCELL",
             "url": "https://ayascell.com/",
             "sameAs": [
+              "https://www.linkedin.com/company/ayascell",
+              "https://github.com/AYASCELL",
               "https://ayascell.com/ecosystem/",
               "https://ayascell.com/AyasOS/",
               "https://ayascell.com/ayas-discussions/",
-              "https://github.com/AYASCELL",
-              "https://www.linkedin.com/company/ayascell",
               "https://www.youtube.com/channel/UCInPupaLoQw-3z29fCrZPmg",
               "https://twitch.tv/ayascellgamingtr"
             ]
@@ -89,7 +89,7 @@
             {
               "@type": "ListItem",
               "position": 2,
-              "name": "Links",
+              "name": "Tüm Bağlantılar",
               "item": "https://ayascell.com/links.html"
             }
           ]
@@ -99,35 +99,23 @@
     </script>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261122_151718">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=20261127_004338">
     <style>
-        .link-category {
-            font-size: 1.1em;
-            color: var(--primary-gold);
-            margin: 40px 0 15px;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
-            padding-bottom: 5px;
-            text-align: left;
-        }
-
-        .link-category i {
-            margin-right: 8px;
-            font-size: 1.2em;
-        }
-
-        .links-wrapper {
-            margin-bottom: 20px;
+        .directory-topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
         }
 
         .social-icons-container {
             display: flex;
             justify-content: center;
-            gap: 15px;
-            margin-bottom: 30px;
+            gap: 14px;
+            margin-bottom: 32px;
+            flex-wrap: wrap;
         }
     </style>
 </head>
@@ -137,234 +125,492 @@
     <canvas id="starfield-canvas"></canvas>
     <div class="glass-overlay"></div>
 
-    <div class="links-container">
-        <!-- Profil Bilgileri -->
-        <div class="profile-avatar avatar-glow" style="width: 120px; height: 120px; margin: 0 auto 15px;">
+    <div class="links-hub-container">
+        <div class="directory-topbar">
+            <a href="index.html" class="back-home-link">
+                <i class="fas fa-arrow-left"></i>
+                <span class="lang-tr">Ana Sayfa</span>
+                <span class="lang-en">Home</span>
+            </a>
+            <button id="lang-toggle" class="lang-btn">
+                <i class="fas fa-globe"></i> <span id="current-lang">TR</span>
+            </button>
+        </div>
+
+        <!-- Yuvarlak Parlayan Logo -->
+        <div class="profile-avatar avatar-glow" style="width: 150px; height: 150px; margin: 0 auto 20px;">
             <img src="assets/2-Photoroom.png" alt="AYASCELL" data-nosnippet>
         </div>
-        <h1 class="gradient-text glow-text" style="font-size: 2.5em; margin-bottom: 5px;">AYASCELL</h1>
-        <p style="opacity: 0.8; margin-bottom: 15px;">
-            <span class="lang-tr">Tüm sosyal medya ve içerik platformlarım.</span>
-            <span class="lang-en">All my social media links & official channels.</span>
+
+        <h1 class="gradient-text glow-text" style="font-size: 3em; margin-bottom: 8px;">AYASCELL</h1>
+        <p style="opacity: 0.85; margin-bottom: 26px; font-size: 1.08em;">
+            <span class="lang-tr">Sosyal medya hesaplarımız, mağaza profillerimiz ve proje bağlantılarımız.</span>
+            <span class="lang-en">Our social media accounts, store profiles, and project links.</span>
         </p>
 
-        <!-- Kategori Dışı Olanlardan Bazıları Logo Olarak -->
+        <!-- Hızlı İkonlar -->
         <div class="social-icons-container">
             <a href="index.html" class="social-icon website-icon" title="Ana Sayfa">
-                <i class="fas fa-home"></i>
+                <i class="fas fa-globe"></i>
             </a>
-            <a href="https://github.com/ayascell" target="_blank" rel="noopener noreferrer" class="social-icon github-icon" title="GitHub">
-                <i class="fab fa-github"></i>
-            </a>
-            <a href="https://discord.gg/aAtRK96qVn" target="_blank" rel="noopener noreferrer" class="social-icon discord-icon" title="Discord Topluluğu">
-                <i class="fab fa-discord"></i>
-            </a>
-            <a href="https://www.linkedin.com/company/ayascell" target="_blank" rel="noopener noreferrer" class="social-icon linkedin-icon" title="LinkedIn">
+            <a href="https://www.linkedin.com/company/ayascell" target="_blank" rel="noopener noreferrer"
+                class="social-icon linkedin-icon" title="LinkedIn">
                 <i class="fab fa-linkedin-in"></i>
             </a>
-        </div>
-
-        <div class="links-wrapper">
-
-            <!-- Önemli Ana Linkler (Kategorisiz - En Üstte) -->
-            <a href="index.html" class="linktree-btn website-btn">
-                <i class="fas fa-globe"></i>
-                <span class="lang-tr">Portfolyo Siteme Dön</span>
-                <span class="lang-en">Back to Portfolio</span>
-            </a>
-            
-            <a href="setup.html" class="linktree-btn setup-btn">
-                <i class="fas fa-desktop"></i>
-                <span class="lang-tr">Çalışma Ortamım & Donanım</span>
-                <span class="lang-en">Workspace & Hardware Setup</span>
-            </a>
-
-            <a href="contributors.html" class="linktree-btn website-btn">
-                <i class="fas fa-hands-helping"></i>
-                <span class="lang-tr">Katkıda Bulunanlar</span>
-                <span class="lang-en">Contributors</span>
-            </a>
-
-            <a href="https://www.linkedin.com/company/ayascell" target="_blank" rel="noopener noreferrer" class="linktree-btn linkedin-btn">
-                <i class="fab fa-linkedin"></i>
-                <span class="lang-tr">LinkedIn</span>
-                <span class="lang-en">LinkedIn</span>
-            </a>
-
-            <a href="https://github.com/ayascell" target="_blank" rel="noopener noreferrer" class="linktree-btn github-btn">
+            <a href="https://github.com/AYASCELL" target="_blank" rel="noopener noreferrer"
+                class="social-icon github-icon" title="GitHub">
                 <i class="fab fa-github"></i>
-                <span class="lang-tr">GitHub Profilim</span>
-                <span class="lang-en">GitHub Profile</span>
             </a>
-
-            <a href="https://github.com/AYASCELL/Ayascell-Archive" target="_blank" rel="noopener noreferrer" class="linktree-btn github-btn">
-                <i class="fas fa-folder"></i> Ayascell Solutions Library
-            </a>
-
-            <a href="https://discord.gg/aAtRK96qVn" target="_blank" rel="noopener noreferrer" class="linktree-btn discord-btn">
+            <a href="https://discord.gg/aAtRK96qVn" target="_blank" rel="noopener noreferrer"
+                class="social-icon discord-icon" title="Discord">
                 <i class="fab fa-discord"></i>
-                <span class="lang-tr">Discord Topluluğumuza Katıl</span>
-                <span class="lang-en">Join Our Discord Community</span>
             </a>
-
-            <!-- AYASCELL Ecosystem Kategorisi -->
-            <h3 class="link-category"><i class="fas fa-cubes"></i> AYASCELL Ecosystem</h3>
-
-            <a href="https://ayascell.com/ecosystem/" target="_blank" class="linktree-btn website-btn">
-                <i class="fas fa-th-large"></i>
-                <span class="lang-tr">AYASCELL Ecosystem Ana Sayfa</span>
-                <span class="lang-en">AYASCELL Ecosystem Hub</span>
+            <a href="mailto:example@example.com" class="social-icon website-icon" title="E-posta">
+                <i class="fas fa-envelope"></i>
             </a>
-
-            <a href="https://ayascell.com/ecosystem/pc.html" target="_blank" class="linktree-btn website-btn">
-                <i class="fas fa-desktop"></i>
-                <span class="lang-tr">PC & Sistem Projeleri</span>
-                <span class="lang-en">PC & System Tools</span>
-            </a>
-
-            <a href="https://ayascell.com/ecosystem/mobile.html" target="_blank" class="linktree-btn website-btn">
-                <i class="fas fa-mobile-alt"></i>
-                <span class="lang-tr">Mobil Uygulamalar</span>
-                <span class="lang-en">Mobile Applications</span>
-            </a>
-
-            <a href="https://play.google.com/store/apps/details?id=com.ayascell.ezanvakti" target="_blank" class="linktree-btn website-btn">
-                <i class="fab fa-google-play" style="color: #00D8FF;"></i>
-                <span class="lang-tr">Muslim: Ezan Vakti & Kuran (Google Play)</span>
-                <span class="lang-en">Muslim: Prayer Times & Quran (Google Play)</span>
-            </a>
-
-            <a href="https://ayascell.com/ecosystem/games.html" target="_blank" class="linktree-btn website-btn">
-                <i class="fas fa-gamepad"></i>
-                <span class="lang-tr">Oyunlar & Eğlence</span>
-                <span class="lang-en">Games & Entertainment</span>
-            </a>
-
-            <a href="https://pixidus.com/tr/game/neon-vanguard-cyber-horde" target="_blank" class="linktree-btn website-btn">
-                <i class="fas fa-play" style="color: #00D8FF;"></i>
-                <span class="lang-tr">Neon Vanguard (Web Oyunu)</span>
-                <span class="lang-en">Neon Vanguard (Web Game)</span>
-            </a>
-
-            <a href="https://ayascell.com/ecosystem/web.html" target="_blank" class="linktree-btn website-btn">
-                <i class="fas fa-globe"></i>
-                <span class="lang-tr">Web Uygulamaları & Araçlar</span>
-                <span class="lang-en">Web Apps & Platforms</span>
-            </a>
-
-            <a href="https://ayasprog.ayascell.com/" target="_blank" class="linktree-btn website-btn">
-                <i class="fas fa-boxes"></i>
-                <span class="lang-tr">AyasProg — Yazılım Kütüphanesi</span>
-                <span class="lang-en">AyasProg — Software Library</span>
-            </a>
-
-            <a href="https://ayastools.ayascell.com/" target="_blank" class="linktree-btn website-btn">
-                <i class="fas fa-tools"></i>
-                <span class="lang-tr">AyasTools — Online Web Araçları</span>
-                <span class="lang-en">AyasTools — Online Web Tools</span>
-            </a>
-
-            <!-- Ayas OS Kategorisi -->
-            <h3 class="link-category"><i class="fas fa-desktop"></i> Ayas OS</h3>
-
-            <a href="https://ayascell.com/AyasOS/" target="_blank" class="linktree-btn website-btn">
-                <i class="fas fa-globe"></i>
-                <span class="lang-tr">Ayas OS Resmi Sayfası</span>
-                <span class="lang-en">Ayas OS Official Site</span>
-            </a>
-
-            <a href="https://ayascell.com/ayas-discussions/" target="_blank" class="linktree-btn website-btn">
-                <i class="fas fa-users"></i>
-                <span class="lang-tr">Ayas OS Topluluk</span>
-                <span class="lang-en">Ayas OS Community</span>
-            </a>
-
-            <a href="https://github.com/AYASCELL/ayas-discussions/discussions" target="_blank" class="linktree-btn github-btn">
-                <i class="fas fa-comments"></i>
-                <span class="lang-tr">Ayas OS GitHub Tartışmaları</span>
-                <span class="lang-en">Ayas OS GitHub Discussions</span>
-            </a>
-
-            <!-- YouTube Kategorisi -->
-            <h3 class="link-category"><i class="fab fa-youtube"></i> YouTube</h3>
-
-            <a href="https://www.youtube.com/@ayascellarchive" target="_blank" class="linktree-btn youtube-btn">
-                <i class="fab fa-youtube"></i> Ayascell Archive
-            </a>
-
-            <a href="https://www.youtube.com/@ayascellgamingtr" target="_blank" class="linktree-btn youtube-btn">
-                <i class="fab fa-youtube"></i> Ayascell Gaming TR
-            </a>
-
-            <!-- Twitch Kategorisi -->
-            <h3 class="link-category"><i class="fab fa-twitch"></i> Twitch</h3>
-
-            <a href="https://www.twitch.tv/ayascellarchive" target="_blank" class="linktree-btn twitch-btn">
-                <i class="fab fa-twitch"></i> Ayascell Archive
-            </a>
-
-            <a href="https://www.twitch.tv/ayascellgamingtr" target="_blank" class="linktree-btn twitch-btn">
-                <i class="fab fa-twitch"></i> Ayascell Gaming TR
-            </a>
-
-
-            <!-- Kick Kategorisi -->
-            <h3 class="link-category"><i class="fas fa-gamepad"></i> Kick</h3>
-
-            <a href="https://kick.com/ayascellarchive" target="_blank" class="linktree-btn kick-btn">
-                <i class="fas fa-gamepad"></i> Ayascell Archive
-            </a>
-
-            <a href="https://kick.com/ayascellgamingtr" target="_blank" class="linktree-btn kick-btn">
-                <i class="fas fa-gamepad"></i> Ayascell Gaming TR
-            </a>
-
-            <!-- Instagram Kategorisi -->
-            <h3 class="link-category"><i class="fab fa-instagram"></i> Instagram</h3>
-
-            <a href="https://instagram.com/ayascellarchive" target="_blank" class="linktree-btn instagram-btn">
-                <i class="fab fa-instagram"></i> Ayascell Archive
-            </a>
-
-            <a href="https://instagram.com/ayascellgamingtr" target="_blank" class="linktree-btn instagram-btn">
-                <i class="fab fa-instagram"></i> Ayascell Gaming TR
-            </a>
-
-
-            <!-- TikTok Kategorisi -->
-            <h3 class="link-category"><i class="fab fa-tiktok"></i> TikTok</h3>
-
-            <a href="https://www.tiktok.com/@ayascellarchive" target="_blank" class="linktree-btn tiktok-btn">
-                <i class="fab fa-tiktok"></i> Ayascell Archive
-            </a>
-
-            <a href="https://www.tiktok.com/@ayascellgamingtr" target="_blank" class="linktree-btn tiktok-btn">
-                <i class="fab fa-tiktok"></i> Ayascell Gaming TR
-            </a>
-
-            <!-- X Kategorisi 
-            <h3 class="link-category"><i class="fab fa-x-twitter"></i> X</h3>
-
-            <a href="https://x.com/ayascellarchive" target="_blank" class="linktree-btn x-btn">
-                <i class="fab fa-x-twitter"></i> Ayascell Archive
-            </a>
-
-            <a href="https://x.com/ayascellgamingtr" target="_blank" class="linktree-btn x-btn">
-                <i class="fab fa-x-twitter"></i> Ayascell Gaming TR
-            </a>
-            -->
-            <!-- Müzik & Podcast Kategorisi -->
-            <!--
-            <h3 class="link-category"><i class="fab fa-spotify"></i> Müzik & Podcast</h3>
-            
-            <a href="https://open.spotify.com/user/ayascell" target="_blank" class="linktree-btn spotify-btn">
-                <i class="fab fa-spotify"></i> Ayascell Yayın Müzikleri
-            </a>
-            -->
         </div>
+
+        <!-- 1. SİTE SAYFALARI -->
+        <section class="links-section-block">
+            <h2 class="links-section-title">
+                <i class="fas fa-compass"></i>
+                <span class="lang-tr">Site &amp; Sayfalar</span>
+                <span class="lang-en">Pages</span>
+            </h2>
+            <div class="links-grid-2">
+                <a href="index.html" class="hub-link-card internal-link" style="--link-rgb: 212, 175, 55;">
+                    <div class="hub-link-left">
+                        <div class="hub-link-icon"><i class="fas fa-home"></i></div>
+                        <div class="hub-link-text">
+                            <strong><span class="lang-tr">Ana Sayfa</span><span class="lang-en">Home</span></strong>
+                            <span>ayascell.com</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-right hub-link-arrow"></i>
+                </a>
+
+                <a href="ecosystem/index.html" class="hub-link-card internal-link" style="--link-rgb: 245, 158, 11;">
+                    <div class="hub-link-left">
+                        <div class="hub-link-icon"><i class="fas fa-cubes"></i></div>
+                        <div class="hub-link-text">
+                            <strong>AYASCELL Ecosystem</strong>
+                            <span><span class="lang-tr">Tüm Ürünler</span><span class="lang-en">All Products</span></span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-right hub-link-arrow"></i>
+                </a>
+
+                <a href="index.html#projects" class="hub-link-card internal-link" style="--link-rgb: 56, 189, 248;">
+                    <div class="hub-link-left">
+                        <div class="hub-link-icon"><i class="fas fa-folder-open"></i></div>
+                        <div class="hub-link-text">
+                            <strong><span class="lang-tr">Öne Çıkan Projeler</span><span class="lang-en">Featured Projects</span></strong>
+                            <span><span class="lang-tr">Uygulama &amp; Yazılımlar</span><span class="lang-en">Apps &amp; Software</span></span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-right hub-link-arrow"></i>
+                </a>
+
+                <a href="contributors.html" class="hub-link-card internal-link" style="--link-rgb: 16, 185, 129;">
+                    <div class="hub-link-left">
+                        <div class="hub-link-icon"><i class="fas fa-hands-helping"></i></div>
+                        <div class="hub-link-text">
+                            <strong><span class="lang-tr">Katkıda Bulunanlar</span><span class="lang-en">Contributors</span></strong>
+                            <span><span class="lang-tr">Altyapı &amp; Topluluk</span><span class="lang-en">Support &amp; Open Source</span></span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-right hub-link-arrow"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- 2. İLETİŞİM & TOPLULUK -->
+        <section class="links-section-block">
+            <h2 class="links-section-title">
+                <i class="fas fa-share-nodes"></i>
+                <span class="lang-tr">İletişim &amp; Topluluk</span>
+                <span class="lang-en">Contact &amp; Community</span>
+            </h2>
+            <div class="links-grid-2">
+                <a href="https://www.linkedin.com/company/ayascell" target="_blank" rel="noopener noreferrer"
+                    class="hub-link-card" style="--link-rgb: 10, 102, 194;">
+                    <div class="hub-link-left">
+                        <div class="hub-link-icon"><i class="fab fa-linkedin"></i></div>
+                        <div class="hub-link-text">
+                            <strong>LinkedIn</strong>
+                            <span>company/ayascell</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                </a>
+
+                <a href="https://github.com/AYASCELL" target="_blank" rel="noopener noreferrer"
+                    class="hub-link-card" style="--link-rgb: 226, 232, 240;">
+                    <div class="hub-link-left">
+                        <div class="hub-link-icon"><i class="fab fa-github"></i></div>
+                        <div class="hub-link-text">
+                            <strong>GitHub</strong>
+                            <span>github.com/AYASCELL</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                </a>
+
+                <a href="https://discord.gg/aAtRK96qVn" target="_blank" rel="noopener noreferrer"
+                    class="hub-link-card" style="--link-rgb: 88, 101, 242;">
+                    <div class="hub-link-left">
+                        <div class="hub-link-icon"><i class="fab fa-discord"></i></div>
+                        <div class="hub-link-text">
+                            <strong>Discord</strong>
+                            <span><span class="lang-tr">Topluluk Sunucusu</span><span class="lang-en">Community Server</span></span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                </a>
+
+                <a href="mailto:example@example.com" class="hub-link-card" style="--link-rgb: 212, 175, 55;">
+                    <div class="hub-link-left">
+                        <div class="hub-link-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="hub-link-text">
+                            <strong><span class="lang-tr">E-posta</span><span class="lang-en">Email</span></strong>
+                            <span>example@example.com</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                </a>
+
+                <a href="https://ayascell.com/ayas-discussions/" target="_blank" rel="noopener noreferrer"
+                    class="hub-link-card" style="--link-rgb: 168, 85, 247;">
+                    <div class="hub-link-left">
+                        <div class="hub-link-icon"><i class="fas fa-users"></i></div>
+                        <div class="hub-link-text">
+                            <strong><span class="lang-tr">Topluluk Odaları</span><span class="lang-en">Community Hub</span></strong>
+                            <span>ayas-discussions</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                </a>
+
+                <a href="https://github.com/AYASCELL/ayas-discussions/discussions" target="_blank" rel="noopener noreferrer"
+                    class="hub-link-card" style="--link-rgb: 148, 163, 184;">
+                    <div class="hub-link-left">
+                        <div class="hub-link-icon"><i class="fas fa-comments"></i></div>
+                        <div class="hub-link-text">
+                            <strong>GitHub Discussions</strong>
+                            <span><span class="lang-tr">Fikir &amp; Geri Bildirim</span><span class="lang-en">Ideas &amp; Q&amp;A</span></span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- 3. EKOSİSTEM ALANLARI (KATEGORİLER) -->
+        <section class="links-section-block">
+            <h2 class="links-section-title">
+                <i class="fas fa-layer-group"></i>
+                <span class="lang-tr">Ekosistem Kategorileri</span>
+                <span class="lang-en">Ecosystem Categories</span>
+            </h2>
+            <div class="links-grid-2">
+                <a href="ecosystem/pc.html" class="hub-link-card internal-link" style="--link-rgb: 56, 189, 248;">
+                    <div class="hub-link-left">
+                        <div class="hub-link-icon"><i class="fas fa-desktop"></i></div>
+                        <div class="hub-link-text">
+                            <strong><span class="lang-tr">PC &amp; Sistem Araçları</span><span class="lang-en">PC &amp; System Tools</span></strong>
+                            <span>Windows · Linux</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-right hub-link-arrow"></i>
+                </a>
+
+                <a href="ecosystem/mobile.html" class="hub-link-card internal-link" style="--link-rgb: 16, 185, 129;">
+                    <div class="hub-link-left">
+                        <div class="hub-link-icon"><i class="fas fa-mobile-screen-button"></i></div>
+                        <div class="hub-link-text">
+                            <strong><span class="lang-tr">Mobil Uygulamalar</span><span class="lang-en">Mobile Applications</span></strong>
+                            <span>Android · Google Play</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-right hub-link-arrow"></i>
+                </a>
+
+                <a href="ecosystem/games.html" class="hub-link-card internal-link" style="--link-rgb: 192, 132, 252;">
+                    <div class="hub-link-left">
+                        <div class="hub-link-icon"><i class="fas fa-gamepad"></i></div>
+                        <div class="hub-link-text">
+                            <strong><span class="lang-tr">Oyunlar</span><span class="lang-en">Games</span></strong>
+                            <span>Play Store · WebGL</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-right hub-link-arrow"></i>
+                </a>
+
+                <a href="ecosystem/web.html" class="hub-link-card internal-link" style="--link-rgb: 245, 158, 11;">
+                    <div class="hub-link-left">
+                        <div class="hub-link-icon"><i class="fas fa-globe"></i></div>
+                        <div class="hub-link-text">
+                            <strong><span class="lang-tr">Web Platformları</span><span class="lang-en">Web Platforms</span></strong>
+                            <span><span class="lang-tr">Online Servisler</span><span class="lang-en">Online Utilities</span></span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-right hub-link-arrow"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- 4. PROJELER, UYGULAMALAR & PLATFORMLAR (GERÇEK LOGOLARIYLA) -->
+        <section class="links-section-block">
+            <h2 class="links-section-title">
+                <i class="fas fa-rocket"></i>
+                <span class="lang-tr">Uygulamalar &amp; Platformlar</span>
+                <span class="lang-en">Apps &amp; Platforms</span>
+            </h2>
+            <div class="links-grid-2">
+                <a href="https://play.google.com/store/apps/details?id=com.ayascell.ezanvakti" target="_blank"
+                    rel="noopener noreferrer" class="hub-link-card" style="--link-rgb: 16, 185, 129;">
+                    <div class="hub-link-left">
+                        <img src="assets/ezan-vakti.png" alt="Muslim: Ezan Vakti & Kuran" class="hub-link-logo" style="border-radius: 11px;" data-nosnippet>
+                        <div class="hub-link-text">
+                            <strong>Muslim: Ezan Vakti &amp; Kuran</strong>
+                            <span>Google Play</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                </a>
+
+                <a href="https://ayasprog.ayascell.com/" target="_blank" rel="noopener noreferrer"
+                    class="hub-link-card" style="--link-rgb: 216, 182, 108;">
+                    <div class="hub-link-left">
+                        <img src="assets/ayasprog.svg" alt="AyasProg" class="hub-link-logo" data-nosnippet>
+                        <div class="hub-link-text">
+                            <strong>AyasProg</strong>
+                            <span><span class="lang-tr">Yazılım Kütüphanesi</span><span class="lang-en">Software Library</span></span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                </a>
+
+                <a href="https://ayastools.ayascell.com/" target="_blank" rel="noopener noreferrer"
+                    class="hub-link-card" style="--link-rgb: 245, 158, 11;">
+                    <div class="hub-link-left">
+                        <img src="assets/ayastools.svg" alt="AyasTools" class="hub-link-logo" data-nosnippet>
+                        <div class="hub-link-text">
+                            <strong>AyasTools</strong>
+                            <span><span class="lang-tr">Online Web Araçları</span><span class="lang-en">Browser Utilities</span></span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                </a>
+
+                <a href="https://pixidus.com/tr/game/neon-vanguard-cyber-horde" target="_blank"
+                    rel="noopener noreferrer" class="hub-link-card" style="--link-rgb: 0, 216, 255;">
+                    <div class="hub-link-left">
+                        <img src="assets/neon-vanguard-icon.png" alt="Neon Vanguard" class="hub-link-logo" style="border-radius: 11px;" data-nosnippet>
+                        <div class="hub-link-text">
+                            <strong>Neon Vanguard</strong>
+                            <span><span class="lang-tr">Web Oyunu</span><span class="lang-en">Web Game</span></span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                </a>
+
+                <a href="https://ayascell.com/AyasOS/" target="_blank" rel="noopener noreferrer"
+                    class="hub-link-card" style="--link-rgb: 212, 175, 55;">
+                    <div class="hub-link-left">
+                        <img src="assets/ayasoslogo.png" alt="Ayas OS" class="hub-link-logo" data-nosnippet>
+                        <div class="hub-link-text">
+                            <strong>Ayas OS</strong>
+                            <span>Debian Linux</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                </a>
+
+                <a href="https://github.com/AYASCELL/Ayascell-Archive" target="_blank" rel="noopener noreferrer"
+                    class="hub-link-card" style="--link-rgb: 148, 163, 184;">
+                    <div class="hub-link-left">
+                        <div class="hub-link-icon"><i class="fas fa-box-archive"></i></div>
+                        <div class="hub-link-text">
+                            <strong>Ayascell Solutions Library</strong>
+                            <span>GitHub Archive</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- 5. YAYIN & SOSYAL MEDYA KANALLARI -->
+        <section class="links-section-block">
+            <h2 class="links-section-title">
+                <i class="fas fa-play-circle"></i>
+                <span class="lang-tr">Sosyal Medya &amp; Yayın</span>
+                <span class="lang-en">Social Media &amp; Channels</span>
+            </h2>
+
+            <!-- YouTube -->
+            <div class="media-platform-group">
+                <div class="media-platform-label">
+                    <i class="fab fa-youtube" style="color: #FF0033;"></i> YouTube
+                </div>
+                <div class="links-grid-2">
+                    <a href="https://www.youtube.com/@ayascellarchive" target="_blank" rel="noopener noreferrer"
+                        class="hub-link-card" style="--link-rgb: 255, 0, 51;">
+                        <div class="hub-link-left">
+                            <div class="hub-link-icon"><i class="fab fa-youtube"></i></div>
+                            <div class="hub-link-text">
+                                <strong>Ayascell Archive</strong>
+                                <span>@ayascellarchive</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@ayascellgamingtr" target="_blank" rel="noopener noreferrer"
+                        class="hub-link-card" style="--link-rgb: 255, 0, 51;">
+                        <div class="hub-link-left">
+                            <div class="hub-link-icon"><i class="fab fa-youtube"></i></div>
+                            <div class="hub-link-text">
+                                <strong>Ayascell Gaming TR</strong>
+                                <span>@ayascellgamingtr</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Twitch -->
+            <div class="media-platform-group">
+                <div class="media-platform-label">
+                    <i class="fab fa-twitch" style="color: #9146FF;"></i> Twitch
+                </div>
+                <div class="links-grid-2">
+                    <a href="https://www.twitch.tv/ayascellarchive" target="_blank" rel="noopener noreferrer"
+                        class="hub-link-card" style="--link-rgb: 145, 70, 255;">
+                        <div class="hub-link-left">
+                            <div class="hub-link-icon"><i class="fab fa-twitch"></i></div>
+                            <div class="hub-link-text">
+                                <strong>Ayascell Archive</strong>
+                                <span>twitch.tv/ayascellarchive</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                    </a>
+                    <a href="https://www.twitch.tv/ayascellgamingtr" target="_blank" rel="noopener noreferrer"
+                        class="hub-link-card" style="--link-rgb: 145, 70, 255;">
+                        <div class="hub-link-left">
+                            <div class="hub-link-icon"><i class="fab fa-twitch"></i></div>
+                            <div class="hub-link-text">
+                                <strong>Ayascell Gaming TR</strong>
+                                <span>twitch.tv/ayascellgamingtr</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Kick -->
+            <div class="media-platform-group">
+                <div class="media-platform-label">
+                    <i class="fas fa-bolt" style="color: #53FC18;"></i> Kick
+                </div>
+                <div class="links-grid-2">
+                    <a href="https://kick.com/ayascellarchive" target="_blank" rel="noopener noreferrer"
+                        class="hub-link-card" style="--link-rgb: 83, 252, 24;">
+                        <div class="hub-link-left">
+                            <div class="hub-link-icon"><i class="fas fa-gamepad"></i></div>
+                            <div class="hub-link-text">
+                                <strong>Ayascell Archive</strong>
+                                <span>kick.com/ayascellarchive</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                    </a>
+                    <a href="https://kick.com/ayascellgamingtr" target="_blank" rel="noopener noreferrer"
+                        class="hub-link-card" style="--link-rgb: 83, 252, 24;">
+                        <div class="hub-link-left">
+                            <div class="hub-link-icon"><i class="fas fa-gamepad"></i></div>
+                            <div class="hub-link-text">
+                                <strong>Ayascell Gaming TR</strong>
+                                <span>kick.com/ayascellgamingtr</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Instagram -->
+            <div class="media-platform-group">
+                <div class="media-platform-label">
+                    <i class="fab fa-instagram" style="color: #E1306C;"></i> Instagram
+                </div>
+                <div class="links-grid-2">
+                    <a href="https://instagram.com/ayascellarchive" target="_blank" rel="noopener noreferrer"
+                        class="hub-link-card" style="--link-rgb: 225, 48, 108;">
+                        <div class="hub-link-left">
+                            <div class="hub-link-icon"><i class="fab fa-instagram"></i></div>
+                            <div class="hub-link-text">
+                                <strong>Ayascell Archive</strong>
+                                <span>@ayascellarchive</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                    </a>
+                    <a href="https://instagram.com/ayascellgamingtr" target="_blank" rel="noopener noreferrer"
+                        class="hub-link-card" style="--link-rgb: 225, 48, 108;">
+                        <div class="hub-link-left">
+                            <div class="hub-link-icon"><i class="fab fa-instagram"></i></div>
+                            <div class="hub-link-text">
+                                <strong>Ayascell Gaming TR</strong>
+                                <span>@ayascellgamingtr</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- TikTok -->
+            <div class="media-platform-group">
+                <div class="media-platform-label">
+                    <i class="fab fa-tiktok" style="color: #25F4EE;"></i> TikTok
+                </div>
+                <div class="links-grid-2">
+                    <a href="https://www.tiktok.com/@ayascellarchive" target="_blank" rel="noopener noreferrer"
+                        class="hub-link-card" style="--link-rgb: 37, 244, 238;">
+                        <div class="hub-link-left">
+                            <div class="hub-link-icon"><i class="fab fa-tiktok"></i></div>
+                            <div class="hub-link-text">
+                                <strong>Ayascell Archive</strong>
+                                <span>@ayascellarchive</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@ayascellgamingtr" target="_blank" rel="noopener noreferrer"
+                        class="hub-link-card" style="--link-rgb: 37, 244, 238;">
+                        <div class="hub-link-left">
+                            <div class="hub-link-icon"><i class="fab fa-tiktok"></i></div>
+                            <div class="hub-link-text">
+                                <strong>Ayascell Gaming TR</strong>
+                                <span>@ayascellgamingtr</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-arrow-up-right-from-square hub-link-arrow"></i>
+                    </a>
+                </div>
+            </div>
+
+        </section>
+
+        <p class="copyright-text" style="margin-top: 28px;">&copy; <span class="current-year"></span> AYASCELL. <span
+                class="lang-tr">Tüm Hakları Saklıdır.</span><span class="lang-en">All Rights Reserved.</span></p>
     </div>
 
-    <script src="app.js?v=20261122_151718"></script>
+    <script src="app.js?v=20261127_004338"></script>
 </body>
 
 </html>

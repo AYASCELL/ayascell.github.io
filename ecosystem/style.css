@@ -142,24 +142,24 @@ body {
 .logo-link {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
     text-decoration: none;
     flex-shrink: 0;
 }
 
 .header-logo-image {
-    height: 44px;
+    height: 75px;
     width: auto;
     object-fit: contain;
-    margin: 0;
-    filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.6));
+    margin: -15px 0;
+    filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.6));
     transition: height 0.3s ease;
 }
 
 .header-logo-text {
-    font-size: 1.4em;
+    font-size: 1.65em;
     font-weight: 800;
-    letter-spacing: 0.8px;
+    letter-spacing: 1px;
     white-space: nowrap;
     transition: font-size 0.3s ease;
 }
@@ -227,22 +227,21 @@ body {
 }
 
 .hero-avatar {
-    width: 140px;
-    height: 140px;
-    margin: 0 auto 20px;
+    width: 160px;
+    height: 160px;
+    margin: 0 auto 25px;
     border-radius: 50%;
-    background: #12121e;
-    border: 2px solid rgba(212, 175, 55, 0.4);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 0 30px rgba(212, 175, 55, 0.25);
+    overflow: hidden;
+    background: transparent;
+    border: 4px solid var(--primary-gold);
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.5), 0 0 60px rgba(212, 175, 55, 0.2);
 }
 
 .hero-avatar img {
-    width: 75%;
-    object-fit: contain;
-    filter: drop-shadow(0 0 12px rgba(212, 175, 55, 0.5));
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background-color: transparent;
 }
 
 .mega-title {
@@ -395,15 +394,18 @@ body {
     height: 64px;
     object-fit: contain;
     border-radius: 16px;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    background: rgba(18, 18, 28, 0.8);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.app-card-icon.logo-plain {
+    border-radius: 0;
 }
 
 .project-card:hover .app-card-icon {
     transform: scale(1.08);
-    box-shadow: 0 8px 24px rgba(212, 175, 55, 0.35);
 }
 
 .project-badge {
@@ -608,7 +610,8 @@ footer {
     }
 
     .header-logo-image {
-        height: 38px;
+        height: 58px;
+        margin: -10px 0;
     }
 
     .header-logo-text {
@@ -714,7 +717,8 @@ footer {
     }
 
     .header-logo-image {
-        height: 34px;
+        height: 50px;
+        margin: -8px 0;
     }
 
     .header-logo-text {
@@ -745,7 +749,8 @@ footer {
     }
 
     .header-logo-image {
-        height: 30px;
+        height: 44px;
+        margin: -6px 0;
     }
 
     .header-logo-text {
@@ -768,5 +773,378 @@ footer {
 
     .showcase-grid, .category-grid {
         gap: 16px;
+    }
+}
+
+
+/* Clean round glowing hero logo animation (matching main site) */
+.hero-avatar {
+    animation: floatEcoLogo 6s ease-in-out infinite;
+}
+
+@keyframes floatEcoLogo {
+    0%, 100% {
+        transform: translateY(0px);
+        box-shadow: 0 0 30px rgba(212, 175, 55, 0.5), 0 0 60px rgba(212, 175, 55, 0.2);
+    }
+    50% {
+        transform: translateY(-10px);
+        box-shadow: 0 0 40px rgba(212, 175, 55, 0.7), 0 0 80px rgba(212, 175, 55, 0.3);
+    }
+}
+
+/* ==========================================================================
+   AMBIENT BRAND CARDS (T-5) & HORIZONTAL CATALOG CARDS (T-6)
+   ========================================================================== */
+.ambient-project-card {
+    --accent-rgb: 212, 175, 55;
+    background:
+        radial-gradient(circle at 100% 0%, rgba(var(--accent-rgb), 0.18) 0%, transparent 56%),
+        rgba(11, 13, 20, 0.84);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-top: 2px solid rgba(var(--accent-rgb), 0.68);
+    border-radius: 18px;
+    padding: 28px 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    transition: all 0.3s ease;
+    text-align: left;
+}
+
+.ambient-project-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(var(--accent-rgb), 0.68);
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.65), 0 0 28px rgba(var(--accent-rgb), 0.16);
+}
+
+.ambient-card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 18px;
+    gap: 12px;
+}
+
+.ambient-card-logo {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.ambient-card-font-icon {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: 2.35rem;
+    color: rgb(var(--accent-rgb));
+    transition: transform 0.3s ease;
+}
+
+.ambient-project-card:hover .ambient-card-logo,
+.ambient-project-card:hover .ambient-card-font-icon {
+    transform: scale(1.08);
+}
+
+.ambient-card-badge {
+    font-size: 0.74rem;
+    font-weight: 600;
+    padding: 4px 11px;
+    border-radius: 999px;
+    background: rgba(var(--accent-rgb), 0.14);
+    color: rgb(var(--accent-rgb));
+    border: 1px solid rgba(var(--accent-rgb), 0.34);
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.ambient-project-card h4 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.ambient-project-card p {
+    font-size: 0.92rem;
+    color: rgba(226, 232, 240, 0.76);
+    line-height: 1.62;
+    margin-bottom: 18px;
+}
+
+.ambient-card-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.ambient-card-action {
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.88rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: fit-content;
+    transition: all 0.25s ease;
+}
+
+.ambient-project-card:hover .ambient-card-action {
+    background: rgba(var(--accent-rgb), 0.2);
+    border-color: rgba(var(--accent-rgb), 0.55);
+    color: #fff;
+}
+
+/* Horizontal Catalog Row Cards (T-6) */
+.catalog-row-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.catalog-row-card {
+    background: rgba(12, 13, 21, 0.82);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 24px 26px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+    transition: all 0.28s ease;
+    text-align: left;
+}
+
+.catalog-row-card:hover {
+    border-color: rgba(212, 175, 55, 0.48);
+    background: rgba(18, 20, 32, 0.9);
+    transform: translateY(-3px);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+}
+
+.catalog-row-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.catalog-row-left img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.catalog-row-card:hover .catalog-row-left img {
+    transform: scale(1.08);
+}
+
+.catalog-row-info h4 {
+    font-size: 1.28rem;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 0 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.catalog-row-info h4 small {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--light-gold);
+    opacity: 0.88;
+}
+
+.catalog-row-info p {
+    font-size: 0.91rem;
+    color: rgba(226, 232, 240, 0.74);
+    margin: 0;
+    line-height: 1.55;
+}
+
+.catalog-row-btn {
+    flex-shrink: 0;
+    padding: 10px 20px;
+    border-radius: 999px;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    color: var(--light-gold);
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 600;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    transition: all 0.25s ease;
+}
+
+.catalog-row-card:hover .catalog-row-btn {
+    background: var(--primary-gold);
+    color: #05050A;
+    border-color: var(--primary-gold);
+}
+
+@media (max-width: 960px) {
+    .catalog-row-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Ecosystem Pillars — Color-Matched Ambient + Animated Watermark Combo (T-9 + T-2 + T8-B) */
+.eco-pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 26px;
+    margin-top: 36px;
+    margin-bottom: 64px;
+}
+
+.eco-pillar-card {
+    --svc-rgb: 212, 175, 55;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 100% 0%, rgba(var(--svc-rgb), 0.15) 0%, transparent 56%),
+        rgba(11, 13, 20, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-top: 2px solid rgba(var(--svc-rgb), 0.62);
+    border-radius: 20px;
+    padding: 30px 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
+    text-align: left;
+    transition: all 0.32s ease;
+}
+
+.eco-pillar-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(var(--svc-rgb), 0.62);
+    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.65), 0 0 28px rgba(var(--svc-rgb), 0.16);
+}
+
+.eco-pillar-watermark {
+    position: absolute;
+    right: -14px;
+    bottom: -18px;
+    font-size: 6.8rem;
+    color: rgba(var(--svc-rgb), 0.045);
+    transform: rotate(-12deg);
+    pointer-events: none;
+    transition: transform 0.42s cubic-bezier(0.2, 0.8, 0.2, 1), color 0.42s ease;
+    z-index: 0;
+}
+
+.eco-pillar-card:hover .eco-pillar-watermark {
+    color: rgba(var(--svc-rgb), 0.11);
+    transform: rotate(-3deg) scale(1.08);
+}
+
+.eco-pillar-card > div {
+    position: relative;
+    z-index: 1;
+}
+
+.eco-pillar-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.eco-pillar-icon {
+    font-size: 1.95rem;
+    color: rgb(var(--svc-rgb));
+    filter: drop-shadow(0 0 12px rgba(var(--svc-rgb), 0.35));
+    transition: transform 0.3s ease;
+}
+
+.eco-pillar-card:hover .eco-pillar-icon {
+    transform: scale(1.08);
+}
+
+.eco-pillar-go {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #E2E8F0;
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    transition: all 0.28s ease;
+}
+
+.eco-pillar-card:hover .eco-pillar-go {
+    background: rgba(var(--svc-rgb), 0.22);
+    border-color: rgba(var(--svc-rgb), 0.6);
+    color: #fff;
+    transform: translateX(3px);
+}
+
+.eco-pillar-card h3 {
+    font-size: 1.38rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.eco-pillar-card p {
+    font-size: 0.93rem;
+    color: rgba(226, 232, 240, 0.76);
+    line-height: 1.64;
+    margin: 0;
+}
+
+.eco-pillar-meta {
+    position: relative;
+    z-index: 1;
+    font-size: 0.79rem;
+    font-weight: 500;
+    color: rgba(148, 163, 184, 0.85);
+    padding-top: 13px;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+@media (max-width: 860px) {
+    .eco-pillars-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 640px) {
+    .catalog-row-card {
+        flex-direction: column;
+        align-items: flex-start;
     }
 }

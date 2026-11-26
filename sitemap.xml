@@ -3,29 +3,27 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
-  <!-- 1. Main Home Portal -->
+  <!-- 1. AYASCELL Main Site -->
   <url>
     <loc>https://ayascell.com/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://ayascell.com/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ayascell.com/" />
     <image:image>
       <image:loc>https://ayascell.com/assets/ayascell-logo-dark.png</image:loc>
-      <image:title>AYASCELL | Full Stack Developer</image:title>
+      <image:title>AYASCELL | Software &amp; Technology</image:title>
     </image:image>
   </url>
 
-  <!-- 2. Ecosystem Main Hub -->
+  <!-- 2. AYASCELL Ecosystem -->
   <url>
     <loc>https://ayascell.com/ecosystem/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/ecosystem/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://ayascell.com/ecosystem/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ayascell.com/ecosystem/" />
     <image:image>
       <image:loc>https://ayascell.com/assets/ayascell-logo-dark.png</image:loc>
@@ -33,14 +31,13 @@
     </image:image>
   </url>
 
-  <!-- 3. Ayas OS Official Portal -->
+  <!-- 3. Ayas OS -->
   <url>
     <loc>https://ayascell.com/AyasOS/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/AyasOS/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://ayascell.com/AyasOS/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ayascell.com/AyasOS/" />
     <image:image>
       <image:loc>https://ayascell.com/assets/ayascell-logo-dark.png</image:loc>
@@ -48,63 +45,45 @@
     </image:image>
   </url>
 
-  <!-- 4. Community & Discussions Portal -->
+  <!-- 4. Community & Discussions -->
   <url>
     <loc>https://ayascell.com/ayas-discussions/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/ayas-discussions/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://ayascell.com/ayas-discussions/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ayascell.com/ayas-discussions/" />
     <image:image>
       <image:loc>https://ayascell.com/assets/ayascell-logo-dark.png</image:loc>
-      <image:title>AYASCELL Topluluk &amp; Discussions</image:title>
+      <image:title>Community &amp; Discussions | AYASCELL</image:title>
     </image:image>
   </url>
 
-  <!-- 5. Workspace & Hardware Setup -->
-  <url>
-    <loc>https://ayascell.com/setup.html</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/setup.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://ayascell.com/setup.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ayascell.com/setup.html" />
-    <image:image>
-      <image:loc>https://ayascell.com/assets/ayascell-logo-dark.png</image:loc>
-      <image:title>Çalışma Ortamım &amp; Donanım | AYASCELL</image:title>
-    </image:image>
-  </url>
-
-  <!-- 6. Contributors & Partners -->
+  <!-- 5. Contributors -->
   <url>
     <loc>https://ayascell.com/contributors.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/contributors.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://ayascell.com/contributors.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ayascell.com/contributors.html" />
     <image:image>
       <image:loc>https://ayascell.com/assets/ayascell-logo-dark.png</image:loc>
-      <image:title>Katkıda Bulunanlar &amp; Çözüm Ortakları | AYASCELL</image:title>
+      <image:title>Contributors | AYASCELL</image:title>
     </image:image>
   </url>
 
-  <!-- 7. Official Links Hub -->
+  <!-- 6. All Links -->
   <url>
     <loc>https://ayascell.com/links.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/links.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://ayascell.com/links.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ayascell.com/links.html" />
     <image:image>
       <image:loc>https://ayascell.com/assets/ayascell-logo-dark.png</image:loc>
-      <image:title>Tüm Resmi Bağlantılar &amp; Platformlar | AYASCELL</image:title>
+      <image:title>All Links | AYASCELL</image:title>
     </image:image>
   </url>
 

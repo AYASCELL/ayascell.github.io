@@ -4968,7 +4968,7 @@ body.show-en div.lang-en, body.show-en p.lang-en, body.show-en h1.lang-en, body.
     min-height: 360px;
 }
 
-#direct-providers .contrib-showcase-grid > .ambient-project-card {
+#direct-providers .contrib-showcase-grid > .ambient-project-card:only-child {
     grid-column: 1 / -1;
     justify-self: center;
     width: calc((100% - 25px) / 2);
@@ -4979,7 +4979,7 @@ body.show-en div.lang-en, body.show-en p.lang-en, body.show-en h1.lang-en, body.
         grid-template-columns: minmax(0, 1fr);
     }
 
-    #direct-providers .contrib-showcase-grid > .ambient-project-card {
+    #direct-providers .contrib-showcase-grid > .ambient-project-card:only-child {
         width: 100%;
     }
 }

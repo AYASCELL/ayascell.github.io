@@ -429,6 +429,14 @@ body {
     transform: translateY(-5px);
 }
 
+.facebook-icon:hover {
+    color: #fff;
+    background: #1877F2;
+    border-color: #1877F2;
+    box-shadow: 0 0 20px #1877F2;
+    transform: translateY(-5px);
+}
+
 .instagram-icon:hover {
     color: #fff;
     background: #E1306C;
@@ -4856,6 +4864,13 @@ body.show-en div.lang-en, body.show-en p.lang-en, body.show-en h1.lang-en, body.
     background: #0A66C2;
     border-color: #0A66C2;
     box-shadow: 0 0 15px rgba(10, 102, 194, 0.4);
+}
+
+.footer-social-links .social-icon.facebook-icon:hover {
+    color: #fff;
+    background: #1877F2;
+    border-color: #1877F2;
+    box-shadow: 0 0 15px rgba(24, 119, 242, 0.4);
 }
 
 .footer-social-links .social-icon.community-icon:hover {

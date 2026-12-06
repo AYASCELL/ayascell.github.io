@@ -6,7 +6,7 @@
   <!-- 1. AYASCELL Main Site -->
   <url>
     <loc>https://ayascell.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/" />
@@ -20,7 +20,7 @@
   <!-- 2. AYASCELL Ecosystem -->
   <url>
     <loc>https://ayascell.com/ecosystem/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/ecosystem/" />
@@ -34,7 +34,7 @@
   <!-- 3. Ayas OS -->
   <url>
     <loc>https://ayascell.com/AyasOS/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/AyasOS/" />
@@ -48,7 +48,7 @@
   <!-- 4. Community & Discussions -->
   <url>
     <loc>https://ayascell.com/ayas-discussions/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/ayas-discussions/" />
@@ -62,7 +62,7 @@
   <!-- 5. Contributors -->
   <url>
     <loc>https://ayascell.com/contributors.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/contributors.html" />
@@ -76,7 +76,7 @@
   <!-- 6. All Links -->
   <url>
     <loc>https://ayascell.com/links.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://ayascell.com/links.html" />

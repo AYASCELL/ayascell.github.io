@@ -6045,12 +6045,28 @@ body.show-en div.lang-en, body.show-en p.lang-en, body.show-en h1.lang-en, body.
     padding-top: 6px;
 }
 
+@media (min-width: 1181px) {
+    .projects-grid > .ambient-project-card:nth-child(3n + 1):nth-last-child(2) {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: calc((100% - 56px) / 3);
+    }
+}
+
 @media (max-width: 1180px) {
     .projects-grid {
         grid-template-columns: repeat(2, 1fr);
     }
     .corp-tech-grid {
         grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 1180px) and (min-width: 769px) {
+    .projects-grid > .ambient-project-card:nth-child(2n + 1):nth-last-child(2) {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: calc((100% - 28px) / 2);
     }
 }
 

@@ -108,4 +108,45 @@ document.addEventListener('DOMContentLoaded', () => {
             el.innerHTML = `&copy; ${currentYear} AYASCELL`;
         }
     });
+
+    // --- Kaydırma Animasyonları (Scroll Reveal) ---
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const revealTargets = document.querySelectorAll([
+        '.section-header',
+        '.eco-pillar-card',
+        '.catalog-row-card',
+        '.ambient-project-card',
+        '.project-card',
+        '.step-card'
+    ].join(','));
+
+    if (!reduceMotion && revealTargets.length && 'IntersectionObserver' in window) {
+        document.documentElement.classList.add('js-reveal');
+
+        revealTargets.forEach(el => {
+            if (el.getBoundingClientRect().top < window.innerHeight * 0.9) return;
+            const index = el.parentElement ? [...el.parentElement.children].indexOf(el) : 0;
+            el.style.animationDelay = (index % 4) * 90 + 'ms';
+            el.classList.add('reveal-pending');
+        });
+
+        const revealer = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                const el = entry.target;
+                el.classList.remove('reveal-pending');
+                el.classList.add('reveal-in');
+                const done = (e) => {
+                    if (e.target !== el) return;
+                    el.classList.remove('reveal-in');
+                    el.style.animationDelay = '';
+                    el.removeEventListener('animationend', done);
+                };
+                el.addEventListener('animationend', done);
+                obs.unobserve(el);
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+        document.querySelectorAll('.reveal-pending').forEach(el => revealer.observe(el));
+    }
 });

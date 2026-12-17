@@ -6118,3 +6118,35 @@ body.show-en div.lang-en, body.show-en p.lang-en, body.show-en h1.lang-en, body.
         text-align: center;
     }
 }
+
+/* ==========================================================================
+   SCROLL REVEAL ANIMATIONS (active only when JS sets .js-reveal on <html>)
+   ========================================================================== */
+.js-reveal .reveal-pending {
+    opacity: 0;
+}
+
+.js-reveal .reveal-in {
+    animation: revealUp 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes revealUp {
+    from {
+        opacity: 0;
+        transform: translateY(26px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .js-reveal .reveal-pending {
+        opacity: 1;
+    }
+
+    .js-reveal .reveal-in {
+        animation: none;
+    }
+}

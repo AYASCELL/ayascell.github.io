@@ -5853,6 +5853,14 @@ body.show-en div.lang-en, body.show-en p.lang-en, body.show-en h1.lang-en, body.
     gap: 18px;
 }
 
+@media (min-width: 769px) {
+    .links-grid-2 > .hub-link-card:nth-child(2n + 1):last-child {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: calc((100% - 18px) / 2);
+    }
+}
+
 .links-grid-1 {
     display: flex;
     flex-direction: column;
